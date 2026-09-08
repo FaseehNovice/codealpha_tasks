@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Log In — Stockroom</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">STOCKROOM<small>General Goods &amp; Supply</small></a>
+    <nav class="main-nav">
+      <a href="index.html">Shop</a>
+      <a href="orders.html">Orders</a>
+      <a href="cart.html" class="nav-cart">Cart <span class="cart-count hidden" data-cart-count>0</span></a>
+    </nav>
+    <div class="nav-user" data-nav-user></div>
+  </div>
+</header>
+
+<main>
+  <div class="auth-shell">
+    <h1>Log in</h1>
+    <p class="sub">Welcome back — sign in to see your cart and orders.</p>
+
+    <div class="form-msg" data-form-msg></div>
+
+    <form data-login-form novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required />
+      </div>
+      <button type="submit" class="btn btn-clay btn-block">Log in</button>
+    </form>
+
+    <p class="switch">New here? <a href="register.html">Create an account</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">STOCKROOM — demo storefront</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

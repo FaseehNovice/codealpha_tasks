@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Your Orders — Stockroom</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">STOCKROOM<small>General Goods &amp; Supply</small></a>
+    <nav class="main-nav">
+      <a href="index.html">Shop</a>
+      <a href="orders.html" class="is-active">Orders</a>
+      <a href="cart.html" class="nav-cart">Cart <span class="cart-count hidden" data-cart-count>0</span></a>
+    </nav>
+    <div class="nav-user" data-nav-user></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Your orders</h2>
+      <span class="count" data-result-count></span>
+    </div>
+
+    <div data-orders-body></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">STOCKROOM — demo storefront</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/orders.js"></script>
+</body>
+</html>

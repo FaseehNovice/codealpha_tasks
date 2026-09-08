@@ -1,6 +1,6 @@
 import Database from "better-sqlite3";
 
-const db = new Database("eComm.db");
+const db = new Database("eComm.db", { verbose: console.log });
 
 db.pragma("foreign_keys = ON");
 
